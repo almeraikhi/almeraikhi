@@ -1,16 +1,9 @@
 ### Hi there 👋
 
-I am Mohammed Almeraikhi, a software consultant and engineer.\
-I have worked on various projects that targeted specific use cases and automated the business logic of others.
+I am Mohammed Almeraikhi, developing software for creatives!\
 
-- 🔭 I’m currently working on [oent.io](https://oent.io/), a creative writing app that organizes a writer's story like never before.
-- ⚡ Skills Showcase: I have a [public repository](https://github.com/almeraikhi/cade-zamora) that showcases my skills in NextJs, React, tRPC, prisma, minio and docker.
-- 👯 I’m looking to collaborate with enterprises as a software consultant to solve their unique problems, and to expand my knowledge to new solutions and approaches.
-- 📫 How to reach me:
-  -  [Blog](https://plusreturn.com/)
+- I'm working on [aftereffects-clip-importer](https://github.com/astrnode/aftereffects-clip-importer) and [oent.io](https://oent.io/). Give them a try and any feedback is appreciated.
+- How to reach me:
   -  [Linkedin](https://www.linkedin.com/in/mohammed-al-meraikhi/)
   -  [Twitter](https://twitter.com/myalmeraikhi)
   -  [Instagram](https://instagram.com/myalmeraikhi)
-  
-  
-Let us get in touch and create something wonderful together!
